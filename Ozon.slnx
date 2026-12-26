@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Ozon.Application/Ozon.Application.csproj" />
+    <Project Path="src/Ozon.Domain/Ozon.Domain.csproj" />
+    <Project Path="src/Ozon.Infrastructure/Ozon.Infrastructure.csproj" />
+  </Folder>
+</Solution>
